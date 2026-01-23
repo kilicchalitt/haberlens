@@ -9,9 +9,13 @@ git clone https://github.com/kilicchalitt/haberlens.git
 cd haberlens
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 make dev        # pip install -e ".[dev]"
-make train      # modeli eğit
-make test       # testleri çalıştır
+make test       # testleri çalıştır (eğitilmiş model veya indirilen veri gerekmez)
+make data       # isteğe bağlı: çok kaynaklı eğitim derlemini indir (~80 MB)
+make train      # isteğe bağlı: modeli eğit (~13 dk)
 ```
+
+TTC-3600 kaynağı RAR arşivi olduğu için Linux'ta `libarchive-tools` paketi gerekir; araç yoksa
+derleme bu kaynağı atlayarak devam eder.
 
 ## İş akışı
 
