@@ -18,8 +18,7 @@ coverage.xml
 htmlcov/
 
 # Model artifacts (reproducible via `haberlens train`)
-models/*
-!models/.gitkeep
+models/
 
 # Local data & secrets
 data/interim/
