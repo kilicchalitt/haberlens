@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 
 # ---------- 1. aşama: bağımlılıkları kur ve modeli eğit ----------
-FROM python:3.12-slim AS builder
+FROM python:3.15-slim AS builder
 
 ENV PIP_NO_CACHE_DIR=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 \
@@ -30,7 +30,7 @@ RUN if [ "$HABERLENS_CORPUS" = "full" ]; then \
     fi
 
 # ---------- 2. aşama: yalın çalışma imajı ----------
-FROM python:3.12-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 LABEL org.opencontainers.image.title="HaberLens" \
       org.opencontainers.image.description="Türkçe haber metni sınıflandırma API'si" \
