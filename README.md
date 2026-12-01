@@ -336,7 +336,7 @@ haberlens/
 ├── docs/                  # Mimari, API, model kartı, deney günlüğü, yol haritası
 ├── reports/               # Benchmark sonuçları
 ├── Dockerfile · docker-compose.yml · Makefile · pyproject.toml
-└── .github/               # CI, Dependabot, issue/PR şablonları
+└── .github/               # CI, Dependabot, issue/PR şablonları, katkı ve güvenlik rehberi
 ```
 
 ## 🧪 Geliştirme
@@ -348,8 +348,8 @@ make lint       # ruff kontrolleri
 make help       # tüm komutlar
 ```
 
-Katkı rehberi için [CONTRIBUTING.md](CONTRIBUTING.md), güvenlik politikası için
-[SECURITY.md](SECURITY.md) dosyalarına bakın.
+Katkı rehberi için [CONTRIBUTING.md](.github/CONTRIBUTING.md), güvenlik politikası için
+[SECURITY.md](.github/SECURITY.md) dosyalarına bakın.
 
 ## 🗺 Yol Haritası
 
@@ -410,8 +410,8 @@ HaberLens, Halit Kılıç tarafından geliştirilmekte ve sürdürülmektedir.
 | Konu | Kanal |
 | --- | --- |
 | Hata bildirimi ve özellik önerisi | [GitHub Issues](https://github.com/kilicchalitt/haberlens/issues/new/choose) |
-| Güvenlik açığı bildirimi | [Güvenlik politikası](SECURITY.md) |
-| Katkıda bulunma | [Katkı rehberi](CONTRIBUTING.md) |
+| Güvenlik açığı bildirimi | [Güvenlik politikası](.github/SECURITY.md) |
+| Katkıda bulunma | [Katkı rehberi](.github/CONTRIBUTING.md) |
 | Profesyonel iletişim | [LinkedIn](https://www.linkedin.com/in/halitkilic/) |
 
 Projeyi faydalı bulduysanız ⭐ vererek destek olabilirsiniz.
