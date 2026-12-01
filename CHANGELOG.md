@@ -4,6 +4,18 @@ Bu projedeki tüm önemli değişiklikler bu dosyada belgelenir.
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) standardına,
 sürümleme [Semantic Versioning](https://semver.org/lang/tr/) kurallarına uyar.
 
+## [Unreleased]
+
+### Değişti
+
+- `CONTRIBUTING.md` ve `SECURITY.md`, issue ve PR şablonlarıyla birlikte `.github/` altına taşındı
+  (GitHub bu konumu tanır; kök dizin sadeleşti)
+
+### Kaldırıldı
+
+- Kullanılmayan `NewsClassifier.predict_labels` metodu (yerine `NewsClassifier.pipeline.predict`)
+- Gereksiz `models/.gitkeep` yer tutucusu; `haberlens train` klasörü kendisi oluşturur
+
 ## [1.1.0] — 2026-11-04
 
 Odak: modelin **eğitimde görmediği yayın organlarının haberlerine** de uygulanabilmesi.
@@ -95,6 +107,7 @@ Proje **HaberLens** adıyla yeniden yapılandırıldı ve üretime hazır hâle 
 - İlk sürüm: Bag-of-Words, TF-IDF, N-Gram, Word2Vec ve BERT temsillerini 3 kategori
   (Ekonomi, Spor, Teknoloji) üzerinde karşılaştıran tek dosyalık betik
 
+[Unreleased]: https://github.com/kilicchalitt/haberlens/compare/v1.1.0...HEAD
 [1.1.0]: https://github.com/kilicchalitt/haberlens/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/kilicchalitt/haberlens/compare/v0.1.0...v1.0.0
 [0.1.0]: https://github.com/kilicchalitt/haberlens/releases/tag/v0.1.0
